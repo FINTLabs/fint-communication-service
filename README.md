@@ -27,7 +27,7 @@ egne oppgaver under [FFS-1865](https://novari-iks.atlassian.net/browse/FFS-1865)
 | `model`  | API-kontrakten (request/response). Bare Jackson-annotasjoner, og bare ved kompilering. | `no.novari:fint-communication-model`  |
 | `client` | HTTP-klient for APIet, blokkerende og reactive.                | `no.novari:fint-communication-client` |
 
-`model` og `client` er kompilert for Java 21. `client` krever Spring Boot 4 (Spring Framework 7 og Jackson 3).
+`model` og `client` er kompilert for Java 21. `model` fungerer med Jackson 2 og 3. `client` er testet med Spring Boot 4, Spring Framework 7 og Jackson 3.
 
 ## Endepunkter
 
