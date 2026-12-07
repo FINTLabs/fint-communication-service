@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ktlint-gradle = "14.2.0"
 ktlint-cli = "1.8.0"
 ktlint-kotlin = "2.2.21"
