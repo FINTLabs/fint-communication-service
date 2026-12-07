@@ -27,7 +27,7 @@ egne oppgaver under [FFS-1865](https://novari-iks.atlassian.net/browse/FFS-1865)
 | `model`  | API-kontrakten (request/response). Bare Jackson-annotasjoner, og bare ved kompilering. | `no.novari:fint-communication-model`  |
 | `client` | HTTP-klient for APIet, blokkerende og reactive.                | `no.novari:fint-communication-client` |
 
-`model` og `client` er kompilert for Java 21 og fungerer med både Spring Boot 3 og 4.
+`model` og `client` er kompilert for Java 21. `client` krever Spring Boot 4 (Spring Framework 7 og Jackson 3).
 
 ## Endepunkter
 
@@ -120,8 +120,7 @@ Krever Java 25 og Docker. Testene og lokal kjøring starter Postgres med Testcon
 ./gradlew check
 ```
 
-`check` kjører tester og ktlint i alle moduler. Klienten testes mot både Spring Framework 6.2
-med Jackson 2 (`:client:test`) og Spring Framework 7 med Jackson 3 (`:client:testSpring7`).
+`check` kjører tester og ktlint i alle moduler. Klienten testes mot Spring Framework 7 og Jackson 3.
 
 ```bash
 ./gradlew :app:bootTestRun
