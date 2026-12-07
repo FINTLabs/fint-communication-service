@@ -15,7 +15,6 @@ updates:
           platform-and-tooling:
               patterns:
                   - "org.jetbrains.kotlin*"
-                  - "com.github.ben-manes.versions"
                   - "org.gradle.toolchains.foojay-resolver-convention"
                   - "org.jlleitschuh.gradle.ktlint"
           minor-and-patch:
@@ -25,8 +24,6 @@ updates:
                   - minor
                   - patch
       ignore:
-          - dependency-name: "jvm"
-          - dependency-name: "plugin.spring"
           - dependency-name: "org.springframework.boot:spring-boot-dependencies"
             update-types: ["version-update:semver-major"]
     - package-ecosystem: docker
