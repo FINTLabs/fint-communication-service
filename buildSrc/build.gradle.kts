@@ -11,7 +11,6 @@ dependencies {
     implementation(libs.kotlin.allopen)
     implementation(libs.ktlint.gradle.plugin)
     implementation(libs.spring.boot.gradle.plugin)
-    implementation(libs.ben.manes.versions.plugin)
 
     constraints {
         implementation(libs.httpclient5)
