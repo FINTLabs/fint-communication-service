@@ -36,6 +36,10 @@ updates:
           time: "04:30"
           timezone: "Europe/Oslo"
       open-pull-requests-limit: 5
+      ignore:
+          - dependency-name: "*novariiks/java"
+            update-types:
+                - "version-update:semver-major"
     - package-ecosystem: github-actions
       directory: "/"
       schedule:
