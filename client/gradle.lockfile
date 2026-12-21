@@ -2,8 +2,8 @@
 # Manual edits can break the build and are not advised.
 # This file is expected to be part of source control.
 # To regenerate this file, run: ./gradlew :client:dependencies --write-locks
-ch.qos.logback:logback-classic:1.6.8=ktlint
-ch.qos.logback:logback-core:1.6.8=ktlint
+ch.qos.logback:logback-classic:1.6.10=ktlint
+ch.qos.logback:logback-core:1.6.10=ktlint
 com.fasterxml.jackson.core:jackson-annotations:2.23=testCompileClasspath,testRuntimeClasspath
 com.github.ajalt.clikt:clikt-jvm:5.0.3=ktlint
 com.github.ajalt.clikt:clikt:5.0.3=ktlint
@@ -97,8 +97,8 @@ org.springframework:spring-core:7.1.1=compileClasspath,testCompileClasspath,test
 org.springframework:spring-expression:7.1.1=testCompileClasspath,testRuntimeClasspath
 org.springframework:spring-web:7.1.1=compileClasspath,testCompileClasspath,testRuntimeClasspath
 org.springframework:spring-webflux:7.1.1=compileClasspath,testCompileClasspath,testRuntimeClasspath
-tools.jackson.core:jackson-core:3.3.0=testCompileClasspath,testRuntimeClasspath
-tools.jackson.core:jackson-databind:3.3.0=testCompileClasspath,testRuntimeClasspath
-tools.jackson.module:jackson-module-kotlin:3.3.0=testCompileClasspath,testRuntimeClasspath
-tools.jackson:jackson-bom:3.3.0=testCompileClasspath,testRuntimeClasspath
+tools.jackson.core:jackson-core:3.3.1=testCompileClasspath,testRuntimeClasspath
+tools.jackson.core:jackson-databind:3.3.1=testCompileClasspath,testRuntimeClasspath
+tools.jackson.module:jackson-module-kotlin:3.3.1=testCompileClasspath,testRuntimeClasspath
+tools.jackson:jackson-bom:3.3.1=testCompileClasspath,testRuntimeClasspath
 empty=annotationProcessor,implementationDependenciesMetadata,kotlinCompilerPluginClasspath,kotlinNativeCompilerPluginClasspath,kotlinScriptDefExtensions,testAnnotationProcessor,testImplementationDependenciesMetadata,testKotlinScriptDefExtensions
