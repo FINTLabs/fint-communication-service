@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: read
       packages: write
-    uses: FINTLabs/fint-flyt-github-workflows/.github/workflows/java-app-build-image.yaml@8df12254647125bffcc736242a810fa8c981f1f6 # v1.0.1
+    uses: FINTLabs/fint-flyt-github-workflows/.github/workflows/java-app-build-image.yaml@b67d95a0b09b09a8cda43730f9df6b5e7e61334c # v1.0.3
     with:
       push-image: ${{ github.event_name == 'push' }}
     secrets: inherit
