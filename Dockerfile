@@ -1,4 +1,4 @@
-FROM ghcr.io/novariiks/java:25@sha256:8f5b78bebbf0a1442e3efb4c3fd4911ef0371d2ab23bae7766e0bbae394fba83
+FROM ghcr.io/novariiks/java:25@sha256:28dcaa1cbe8b61eef3680cc65b6bb8747390d953b0f5ca665b4aa17353998601
 ENV TZ="Europe/Oslo"
 ENV JAVA_TOOL_OPTIONS=-XX:+ExitOnOutOfMemoryError
 WORKDIR /app
